@@ -9,6 +9,7 @@ ENV/
 
 # Datasets
 data/
+/extracted_images
 datasets/
 *.csv
 *.json
